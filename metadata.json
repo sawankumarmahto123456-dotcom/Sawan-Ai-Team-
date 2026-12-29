@@ -1,0 +1,6 @@
+{
+  "name": "Sawan AI Studio",
+  "description": "All-in-one AI creator platform by Sawan Editor with AI Manager, Script Writer, Video Storyboard Creator, Thumbnail Studio, local Video Editor, Voice & Captions, and Social Media Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

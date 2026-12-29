@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Sawan AI Studio</string>
+    <string name="brand_subtitle">BY SAWAN EDITOR</string>
+    <string name="ai_placeholder_notice">Sample AI output — Firebase is disabled. Enable Firebase to connect live Gemini AI.</string>
+    <string name="ai_placeholder_badge">Sample Mode</string>
+    <string name="video_storyboard_disclaimer">Storyboard &amp; prompt plan only — no video file rendered.</string>
+    <string name="free_first_badge">Free-First • Local Processing</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_manager">Manager</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_library">Library</string>
+</resources>
